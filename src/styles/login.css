@@ -1,0 +1,93 @@
+/* login.css - Premium glassmorphism login page */
+:root {
+  --login-bg: linear-gradient(135deg, rgba(30,30,35,0.85), rgba(45,45,55,0.85));
+  --card-bg: rgba(255,255,255,0.08);
+  --card-radius: 1rem;
+  --card-backdrop: blur(12px);
+  --font-primary: 'Inter', sans-serif;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--login-bg);
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+}
+
+.login-card {
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: 1rem;
+  width: 280px;
+  backdrop-filter: var(--card-backdrop);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-card h2 {
+  margin: 0.25rem 0 0.15rem;
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: var(--accent-bright);
+}
+
+.login-card .subtitle {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.login-card .form-group {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.login-card .form-control {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: rgba(255,255,255,0.06);
+  color: var(--text-primary);
+}
+
+.login-card .form-control:focus {
+  outline: none;
+  border-color: var(--accent-bright);
+  background: rgba(255,255,255,0.08);
+}
+
+.login-card .btn-primary {
+  background: var(--accent-bright);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.login-card .btn-primary:hover {
+  background: var(--accent);
+}
+
+.login-card .alert {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: rgba(255,0,0,0.1);
+  color: #ff6b6b;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
